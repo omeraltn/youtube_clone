@@ -1,4 +1,9 @@
 import { Link } from "react-router-dom"
+import { IoIosSearch, IoIosVideocam } from "react-icons/io";
+import { FaBell } from "react-icons/fa";
+import { MdVideoLibrary } from "react-icons/md";
+
+
 
 
 const Header = () => {
@@ -8,9 +13,16 @@ const Header = () => {
    <h1 className="text-xl sm:text-2xl font-mono    ">Youtube</h1>
    </Link>
    <form className="flex border border-gray-400 rounded-[20px] overflow-hidden" >
-    <input type="text" className="bg-black" name="input23" />
-    <button className="px-3 bg-zinc-800 sm:px-4 sm:text-2xl hover:bg-zinc-600 cursor-pointer transition  duration-700">a</button>
+    <input type="text" className="bg-black px-2 sm:px-5 py-1 sm:py-2 border border-transparent  focus:border-blue-500 rounded-l-[20px]"  />
+    <button className="px-3 bg-zinc-800 sm:px-4 sm:text-2xl hover:bg-zinc-600 cursor-pointer transition  duration-700"><IoIosSearch />
+   </button>
    </form> 
+   <div className="flex gap-3 text-xl cursor-pointer max-sm:hidden"> 
+    <FaBell className="hover:text-gray-400 transition"/>
+   <IoIosVideocam className="hover:text-gray-400 transition" />
+   <MdVideoLibrary className="hover:text-gray-400 transition" />
+   </div>
+
   </header>
   
   
