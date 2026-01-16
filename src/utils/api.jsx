@@ -3,7 +3,7 @@ import axios from "axios";
 const api = axios.create({
 
   headers: {
-    'x-rapidapi-key': '733bf6f8c4mshe061d86e95ec5f2p1c6bfbjsn5f9071316d97',
+    'x-rapidapi-key': 'b83b3a0902msh633c26c40f19f55p192d94jsn45f841e4d276',
     'x-rapidapi-host': 'yt-api.p.rapidapi.com'
   }
 });

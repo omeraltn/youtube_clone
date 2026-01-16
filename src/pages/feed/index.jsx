@@ -2,6 +2,9 @@ import React, { useEffect, useState } from "react";
 import Sidebar from "./sidebar";
 import api from "../../utils/api";
 import { useSearchParams } from "react-router-dom";
+import Card from "../../components/card";
+import Error from "../../components/error";
+import Loader from "../../components/loader";
 
 const Feed = () => {
   const [videos, setViteos] = useState(null);
@@ -9,6 +12,7 @@ const Feed = () => {
 
   const [params] = useSearchParams();
   const selected = params.get("category");
+   
 
   useEffect(() => {
     setViteos(null);
@@ -23,13 +27,13 @@ const Feed = () => {
   return (
     <div className="flex gap-10">
       <Sidebar />
-      <div>
+      <div className="videos">
         {error ? (
-          <h1>Hata bilgisi</h1>
+          <Error msg={error} />
         ) : !videos ? (
-          <h1>YÜKLENİYOR</h1>
+          <Loader />
         ) : (
-          videos.map((i,key) => <div key={key}> Video </div>)
+          videos.map((i,key) => <Card key={key} item={i}/>  )
         )}
       </div>
     </div>
