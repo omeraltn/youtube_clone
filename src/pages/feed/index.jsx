@@ -18,7 +18,6 @@ const Feed = () => {
     setViteos(null);
  const url = !selected ? "/trending" : selected==="trending"  ? "/trending" : `/search?query=${selected}`;
    
-  console.log(url);
 
     api.get(`https://yt-api.p.rapidapi.com${url}`)
       .then((response) => setViteos(response.data.data))

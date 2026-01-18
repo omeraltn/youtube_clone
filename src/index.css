@@ -1,7 +1,16 @@
 @import "tailwindcss";
 
+@layer components {
+    .secondary {
+        background-color: #3e403f;
+    }
+    .primary{
+         color: #0f0f0f;
+    }
+}
+
 body{
-    background-color: black;
+    background-color: #0F0F0F;
     color: white;
     overflow: hidden;
 }
@@ -15,4 +24,44 @@ body{
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     width: 100%;
     
+}
+
+/* ? detay sayfası */
+.page-contant{
+    max-width: 1600px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: auto 400px;
+    gap: 40px;
+    padding: 40px 60px;
+
+}
+
+@media (max-width: 1200px){
+    .page-contant{
+        grid-template-columns: 1fr;
+        padding: 30px 20px ;
+    }
+}
+/* * kart stillendirmesi */
+.col{
+ display: grid;
+ gap: 20px;
+}
+
+.row{
+    display: grid;
+    grid-template-columns: 250px auto;
+    gap: 20px;
+}
+
+.row .pp, .row .views{
+    display: none;
+
+}
+
+@media (max-width: 730px){
+    .wrapper .row{
+           grid-template-columns: 1fr 2fr !important;
+    }
 }
